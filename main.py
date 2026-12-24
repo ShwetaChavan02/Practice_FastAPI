@@ -62,6 +62,7 @@ def get_db_connection():
     return connection
 
 # insert data into database , using post method in postman
+# 201, status code for new resource created
 @app.post("/students",status_code=201)
 def create_students(students: Students):
     connection=get_db_connection()
