@@ -18,7 +18,7 @@ class StudentUpdate(BaseModel):
 @app.get("/")
 def greet():
     return {
-        "message": "Welcome to the Student Registration API"
+        "message": "Welcome to FastAPI Day1 - SQL"
     }
 
 
@@ -237,9 +237,3 @@ def delete_students(student_id: int):
     return {
         "message": "Student deleted successfully..."
     }
-
-
-
-
-
-
