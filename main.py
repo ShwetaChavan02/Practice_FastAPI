@@ -18,7 +18,7 @@ class StudentUpdate(BaseModel):
 @app.get("/")
 def greet():
     return {
-        "message": "Welcome to FastAPI Day1 - SQL"
+        "message": "Welcome to FastAPI - Day1 - SQL"
     }
 
 
